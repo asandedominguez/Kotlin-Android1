@@ -25,8 +25,8 @@ import kotlinx.coroutines.launch
 // Indica que esta función dibuja elementos visuales en la pantalla
 @Composable
 // Función principal que construye toda la pantalla de la máquina de café
-fun MaquinaDeCafeScreen(modifier: Modifier = Modifier) {
-    val model: MyViewModel = MyViewModel()
+fun MaquinaDeCafeScreen(modifier: Modifier = Modifier, model: MyViewModel) {
+
 
     // Guarda si el menú desplegable está abierto (true) o cerrado (false)
     var menuAbierto by remember { mutableStateOf(false) }
@@ -243,6 +243,6 @@ private fun OpcionAzucar(texto: String, marcado: Boolean, onSeleccionar: () -> U
 // Función que carga el tema visual de la app y muestra la pantalla de la máquina
 fun MaquinaDeCafePreview() {
     MyApplicationTheme {
-        MaquinaDeCafeScreen()
+        MaquinaDeCafeScreen(model = MyViewModel())
     }
 }
