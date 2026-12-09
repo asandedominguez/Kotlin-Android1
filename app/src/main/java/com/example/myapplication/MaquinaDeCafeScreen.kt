@@ -46,16 +46,6 @@ fun MaquinaDeCafeScreen(modifier: Modifier = Modifier) {
     // Comprueba que haya café elegido, opción de azúcar y dinero mayor a 0
     val listoParaPreparar = tipoCafe.isNotEmpty() && azucar.isNotEmpty() && cantidadDinero > 0.0
 
-    class MainActivity: ComponentActivity() {
-        override fun onCreate(savedInstanceState: Bundle?) {
-            super.onCreate(savedInstanceState)
-            enableEdgeToEdge()
-            setContent {
-                (model)
-            }
-        }
-    }
-
     // Organiza todos los elementos de la pantalla uno debajo del otro (en columna)
     Column(
         // Ocupa toda la pantalla y deja un margen interior de 24dp en los bordes
