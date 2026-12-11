@@ -82,7 +82,7 @@ fun MaquinaDeCafeScreen(modifier: Modifier = Modifier, model: MyViewModel) {
                 Row(
                     // Ocupa todo el ancho y deja un espacio interior de 16dp
                     modifier = Modifier.fillMaxWidth().padding(16.dp),
-                    // Separa los dos textos: uno a la izquierda y otro a la derecha
+                    // Separa los dos textos: uno a la izquierda y otro a la derecha // Separa los dos textos: uno a la izquierda y otro a la derecha
                     horizontalArrangement = Arrangement.SpaceBetween
                 ) {
                     // Muestra el café elegido o "Selecciona" si aún no hay ninguno

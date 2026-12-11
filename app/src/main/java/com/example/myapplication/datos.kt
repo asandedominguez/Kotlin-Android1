@@ -1,23 +1,28 @@
 package com.example.myapplication
 
-// 1. Molde para representar cada tipo de café disponible
+enum class EstadoMaquina(val texto: String) {
+    ESPERANDO("Listo"),
+    PREPARANDO("Preparando..."),
+    ENTREGADO("¡Café entregado!")
+}
+
 data class Cafe(
     val nombre: String,
     val precio: Double
 )
 
-// 2. Molde para guardar el pedido actual del usuario
-data class PedidoCafe(
+data class Pedido(
     val cafe: Cafe? = null,
-    val conAzucar: Boolean? = null, // true = con azúcar, false = sin azúcar, null = sin elegir
-    val dineroIntroducido: Double = 0.0
+    val azucar: Boolean? = null,
+    val dinero: Double = 0.0
 )
 
-// 3. Objeto con los datos fijos de la máquina (catálogo)
-object DatosMaquina {
-    val listaCafes = listOf(
-        Cafe(nombre = "Latte", precio = 1.50),
-        Cafe(nombre = "Solo", precio = 1.00),
-        Cafe(nombre = "Leche", precio = 1.20)
+object Datos {
+    val Cafes = listOf(
+        Cafe(nombre = "Latte", precio = 2.50),
+        Cafe(nombre = "Solo", precio = 1.20),
+        Cafe(nombre = "Leche", precio = 3.00)
     )
+
+    val Estados = EstadoMaquina.entries
 }
