@@ -1,4 +1,4 @@
-package com.example.observador
+package com.example.myapplication
 
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableDoubleStateOf
@@ -7,8 +7,6 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.myapplication.Bebida
-import com.example.myapplication.CoffeeMachineState
 import com.example.myapplication.CoffeeMachineState.*
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
