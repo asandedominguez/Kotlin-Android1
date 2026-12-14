@@ -213,20 +213,20 @@ fun IU(modifier: Modifier = Modifier, model: MyViewModel) {
             modifier = Modifier.padding(vertical = 16.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            // Mensaje principal del estado actual (ej: "Listo", "Preparando...", "¡Toma tu café!")
+            // Mensaje principal del estado actual
             Text(
                 text = currentState.mensajeUI,
                 style = MaterialTheme.typography.titleLarge,
                 fontWeight = FontWeight.Bold,
                 textAlign = TextAlign.Center
             )
-            // Nombre técnico del estado (ej: "E1_Idle")
+            // Nombre del estado en texto claro
             Text(
-                text = "Estado actual: ${currentState::class.simpleName}",
+                text = "Estado actual: ${currentState.estado}",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
-            // Aviso en rojo si eligió bebida pero aún no ha metido dinero suficiente
+            // Aviso en rojo si falta dinero
             if (!maquinaOcupada && bebidaSeleccionada != null && saldo < precioActual) {
                 Text(
                     text = "Faltan ${String.format("%.2f", precioActual - saldo)} €",
